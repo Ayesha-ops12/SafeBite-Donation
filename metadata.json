@@ -1,0 +1,12 @@
+{
+  "name": "SafeBite",
+  "description": "SafeBite — Food Donation & Delivery Platform connecting donors, NGOs, and volunteers to reduce food waste.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
